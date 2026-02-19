@@ -1,5 +1,9 @@
 
-
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f79292;
+}
 .product-card button {
   margin-top: 10px;
   padding: 8px 12px;
